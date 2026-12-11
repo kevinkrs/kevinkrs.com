@@ -28,7 +28,8 @@ export const services = [
 ];
 
 // Only organisation, position, optional location, one-line note, tech stack and link are shown.
-export type Row = { org: string; title: string; location?: string; note?: string; stack?: string[]; url?: string };
+// `logo` is a path under public/, shown before the name.
+export type Row = { org: string; title: string; location?: string; note?: string; stack?: string[]; url?: string; logo?: string };
 
 export const experience: Row[] = [
   {
@@ -55,6 +56,19 @@ export const experience: Row[] = [
     org: 'Celver AG', title: 'Working Student, Data Engineering', location: 'Hamburg',
     note: 'Data pipelines and customer onboarding for a data analytics platform.',
     stack: ['Databricks', 'PySpark', 'Spark SQL', 'Azure'],
+  },
+];
+
+export const projects: Row[] = [
+  {
+    org: 'Equip', title: 'Claude Code plugin', url: 'https://github.com/kevinkrs/equip', logo: '/logos/equip.svg',
+    note: "Proposes and runs the right agent setup for each ticket. A typo doesn't need a design review, and a billing migration shouldn't ship without one: a fixed ruleset picks which model works, whether someone clarifies first, and who reviews.",
+    stack: ['TypeScript', 'Claude Code', 'OpenTelemetry'],
+  },
+  {
+    org: 'Spoken', title: 'Voice-first todo app', url: 'https://github.com/kevinkrs/spoken', logo: '/logos/spoken.svg',
+    note: 'Speak a thought, get a structured todo. Voice notes become tasks via the LLM you choose, self-hosted on Supabase.',
+    stack: ['React', 'Supabase', 'Gemini / OpenAI / Claude / Ollama'],
   },
 ];
 

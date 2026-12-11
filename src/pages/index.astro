@@ -3,10 +3,11 @@ import Base from '../layouts/Base.astro';
 import Harbor from '../components/Harbor.astro';
 import Coffee from '../components/Coffee.astro';
 import QuestIcon from '../components/QuestIcon.astro';
-import { profile, intro, services, experience, education, awards, certifications, sideQuests, setup, setupUpdated, type Row } from '../data/site';
+import { profile, intro, services, experience, projects, education, awards, certifications, sideQuests, setup, setupUpdated, type Row } from '../data/site';
 
 const lists: { id: string; title: string; rows: Row[] }[] = [
   { id: 'experience', title: 'Experience', rows: experience },
+  { id: 'open-source', title: 'Open source', rows: projects },
   { id: 'education', title: 'Education', rows: education },
   { id: 'awards', title: 'Awards & Scholarships', rows: awards },
   { id: 'certifications', title: 'Certifications', rows: certifications },
@@ -49,7 +50,7 @@ const year = new Date().getFullYear();
           <div class="list">
             {l.rows.map((r) => (
               <div class="item">
-                <span>{r.url ? <a href={r.url} rel="noopener">{r.org}</a> : r.org}</span>
+                <span>{r.logo && <img class="logo" src={r.logo} alt="" width="20" height="20" />}{r.url ? <a href={r.url} rel="noopener">{r.org}</a> : r.org}</span>
                 <span class="meta">{r.title}{r.location && ` · ${r.location}`}</span>
                 {r.note && <span class="note">{r.note}</span>}
                 {r.stack && <span class="meta stack">{r.stack.join(' · ')}</span>}
@@ -128,6 +129,7 @@ const year = new Date().getFullYear();
   .meta { color: var(--muted); font-family: var(--font); font-size: 0.8125rem; }
   .note { color: var(--muted); font-size: 0.9375rem; margin-top: 0.25rem; }
   .stack { margin-top: 0.25rem; }
+  .logo { display: inline-block; vertical-align: -0.2em; margin-right: 0.5em; border-radius: 4px; }
   .copy .lede { color: var(--muted); margin: -0.6rem 0 1.2rem; font-size: 0.9375rem; }
 
   .foot {
