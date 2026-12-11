@@ -11,6 +11,5 @@
     <!-- eye patch -->
     <ellipse cx="292" cy="196" rx="104" ry="46" transform="rotate(14 292 196)" fill="#E8EEFF"/>
   </g>
-  <!-- border in the UI line-strong colour -->
   <rect x="5" y="5" width="502" height="502" rx="111" fill="none" stroke="#6EA8FF" stroke-opacity="0.38" stroke-width="10"/>
 </svg>
