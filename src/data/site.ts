@@ -66,8 +66,8 @@ export const projects: Row[] = [
     stack: ['TypeScript', 'Claude Code', 'OpenTelemetry'],
   },
   {
-    org: 'Spoken', title: 'Voice-first todo app', url: 'https://github.com/kevinkrs/spoken', logo: '/logos/spoken.svg',
-    note: 'Speak a thought, get a structured todo. Voice notes become tasks via the LLM you choose, self-hosted on Supabase or Convex.',
+    org: 'Spoken', title: 'Voice notes app', url: 'https://github.com/kevinkrs/spoken', logo: '/logos/spoken.svg',
+    note: 'Speak a thought, get a structured note: a todo list, meeting notes or a journal entry, via the LLM you choose, on Supabase or Convex.',
     stack: ['React', 'Supabase or Convex', 'Gemini / OpenAI / Claude / Ollama'],
   },
 ];
