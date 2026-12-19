@@ -2,7 +2,8 @@
 
 export const profile = {
   name: 'Kevin Kraus',
-  role: 'Product Engineer',
+  role: 'Software Engineer',
+  focus: 'Product & Tech',
   pitch: 'I turn ideas into working software and help teams scale it, with AI built in properly.',
   location: 'Hamburg',
   email: 'hello@kevinkrs.com',
@@ -12,7 +13,7 @@ export const profile = {
 };
 
 export const intro = [
-  "I'm a product engineer specialising in software architecture and AI engineering, with over five years in the field. I turned a love for building things into my job. From rough idea to prototype to a product people use, I've been through that cycle many times, and starting something new still excites me.",
+  "I'm a software engineer specialising in architecture and AI engineering, with over five years in the field. I turned a love for building things into my job. From rough idea to prototype to a product people use, I've been through that cycle many times, and starting something new still excites me.",
   "My path into AI started during my undergrad in Karlsruhe and took me through Seoul to Hamburg. Along the way I built deep expertise in machine learning, and for the last two years I've focused on agentic AI systems built on LLMs. With AI writing more and more of the code, software architecture matters more than ever. That's where I put most of my thinking: how a system is shaped, how it scales and how it stays maintainable.",
 ];
 
