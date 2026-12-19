@@ -39,7 +39,7 @@ const year = new Date().getFullYear();
         <h2 id="services-title">What I do</h2>
         <div class="list">
           {services.map((s) => (
-            <div class="item"><span>{s.title}</span><span class="meta">{s.text}</span></div>
+            <div class="item"><span>{s.title}</span><span class="meta">{s.years}</span><span class="note">{s.text}</span></div>
           ))}
         </div>
       </section>
