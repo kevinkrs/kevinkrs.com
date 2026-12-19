@@ -19,11 +19,18 @@ export const intro = [
 export const services = [
   {
     title: 'Full-Stack Software Development',
+    years: '3+ years',
     text: 'From rough idea to a product people actually use, end to end. Like PLANIT//PRIMA, a data protection platform, and HIVESOUND, a voice assistant now serving 1,000+ beekeepers.',
   },
   {
-    title: "AI that gets shit done",
+    title: 'GenAI & Agentic Engineering',
+    years: '2+ years',
     text: 'AI in production, not in a demo. I trained ML models on real-world data at UKE and HIVESOUND, and shipped agentic pipelines to production at HIVESOUND and BCG Platinion. And I set up coding harnesses like Claude Code with agentic orchestration, so AI writes code your team can trust.',
+  },
+  {
+    title: 'Cloud, DevOps & Infrastructure',
+    years: '1+ years',
+    text: 'Getting it running and keeping it running. HIVESOUND runs on GCP, and I built on Azure at BCG Platinion and Celver.',
   },
 ];
 
